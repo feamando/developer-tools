@@ -1,0 +1,23 @@
+# Credentials and secrets
+.env
+*.token.json
+token.json
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+
+# Local state
+data/roadmap/state.json

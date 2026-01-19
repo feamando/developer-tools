@@ -1,0 +1,40 @@
+# PM-OS Developer Configuration
+# Copy to config.yaml and customize
+
+version: "3.0.0-dev"
+
+# Environment mode
+mode: "developer"  # "developer" | "standalone" | "pm-os"
+
+# User Profile
+user:
+  name: "Developer"
+  email: "dev@example.com"
+
+# Feature toggles
+features:
+  fpf_enabled: true
+  confucius_enabled: true
+  ralph_enabled: true
+  orthogonal_enabled: true
+
+# Path configuration (relative to developer/)
+paths:
+  data: "./data"
+  sessions: "./data/sessions"
+  ralph: "./data/ralph"
+  reasoning: "./data/reasoning"
+
+# Session settings
+sessions:
+  auto_save_interval: 30
+  max_sessions: 50
+
+# Integration settings (optional)
+integrations:
+  gemini:
+    enabled: false
+    model: "gemini-2.0-flash"
+  slack:
+    enabled: false
+    channel: ""
